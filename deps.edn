@@ -1,8 +1,8 @@
 {:paths ["src"]
 
  :deps {io.github.jlt-commons/lev {:git/url "https://github.com/jlt-commons/lev"
-                                   :git/tag "v0.3.7"
-                                   :git/sha "3b9ade2a66bd5f5fbdc39c942c2fca30421c7427"}
+                                   :git/tag "v0.3.9"
+                                   :git/sha "5018cb7cf19b8f1ebabe1a0d74e770c0f6102ff7"}
         org.clojure/data.json {:mvn/version "2.5.1"}
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
                                :git/tag "v0.1.7"
