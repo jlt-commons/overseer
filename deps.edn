@@ -1,15 +1,15 @@
 {:paths ["src"]
 
  :deps {io.github.jlt-commons/lev {:git/url "https://github.com/jlt-commons/lev"
-                                   :git/tag "v0.3.10"
-                                   :git/sha "7ceab71de18b4ee4d52818dc8ca58a70589b32ab"}
+                                   :git/tag "v0.3.11"
+                                   :git/sha "53fca2cf2f568bb0245f8592b409eba72a05dde2"}
         org.clojure/data.json {:mvn/version "2.5.1"}
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.7"
-                               :git/sha "dcc4822d723a56d92c47f9da030a67313908bab1"}
+                               :git/tag "v0.1.13"
+                               :git/sha "4763b4682002e9233822fccff74b8d295e3c3ad8"}
         jolt-lang/ring-chez-adapter {:git/url "https://github.com/jolt-lang/ring-chez-adapter"
-                                     :git/tag "v0.9.0"
-                                     :git/sha "c2c2462ab10503c4927d4bbf03e72a29ea7aa531"}
+                                     :git/tag "v0.13.1"
+                                     :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
         askonomm/ruuter {:git/url "https://git.nmm.ee/asko/ruuter.git"
                          :git/tag "v2.1.1"
                          :git/sha "263f868cf19e73ccda7cda6b4d4af1d8fe504749"}}
