@@ -5,8 +5,8 @@
                                    :git/sha "9df94eb6dd578974b8db5f9ffb1c510298c4c169"}
         org.clojure/data.json {:mvn/version "2.5.1"}
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.14"
-                               :git/sha "20b5d25c265094f380f31c32f8d69c742fe5cc46"}
+                               :git/tag "v0.1.15"
+                               :git/sha "8c87f258153581d0e98bf556b0b2e091eae0339e"}
         jolt-lang/ring-chez-adapter {:git/url "https://github.com/jolt-lang/ring-chez-adapter"
                                      :git/tag "v0.13.2"
                                      :git/sha "f284f7a98ea7cb9ee9728bdb3e5022f329be4dcd"}
